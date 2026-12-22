@@ -1,4 +1,4 @@
--- Reconstructed from the Java queries for a fresh, empty MySQL database.
+-- MySQL schema for the Request Monitoring System local demo.
 -- Select request_monitoring_db before importing. No records are included.
 CREATE TABLE users (
     username VARCHAR(100) PRIMARY KEY,
