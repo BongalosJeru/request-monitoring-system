@@ -1,6 +1,6 @@
 # Request Monitoring System | Desktop application
 
-I built this Java Swing application to track service requests at San Beda University. Staff can follow a request from submission to final approval and review notes at each step.
+The Request Monitoring System is a Java Swing application designed to track service requests at San Beda University. Staff can follow a request from submission to final approval and review notes at each step.
 
 **Tools** · Java 22 · Swing · MySQL · JDBC · Maven
 
