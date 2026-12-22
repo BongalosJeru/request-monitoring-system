@@ -1,0 +1,12 @@
+/target/
+*.class
+.env
+.env.*
+*.log
+*.zip
+nbactions-private.xml
+nb-configuration.xml
+.idea/
+.vscode/
+*.sql
+!/database/schema.sql
